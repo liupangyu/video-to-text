@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "video-to-text": {
+      "command": "python",
+      "args": ["C:\\Users\\<你的用户名>\\skills\\video-to-text\\scripts\\mcp_server.py"],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "VTT_MODEL_SIZE": "small"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "video-to-text": {
+      "command": "/absolute/path/to/vtt-env/bin/python",
+      "args": ["/absolute/path/to/video-to-text/scripts/mcp_server.py"],
+      "env": {
+        "VTT_MODEL_SIZE": "large-v3-turbo",
+        "VTT_DEVICE": "cuda",
+        "VTT_API_BASE": "http://127.0.0.1:11434/v1",
+        "VTT_LLM_MODEL": "qwen2.5:7b",
+        "VTT_API_KEY": "local"
+      }
+    }
+  }
+}

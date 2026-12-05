@@ -1,0 +1,29 @@
+{
+  "name": "video-to-text",
+  "version": "1.0.0",
+  "description": "视频转文字：贴视频链接（抖音/B站/YouTube 等公开视频）或本地文件，在本机用 faster-whisper 转成带时间点的逐字稿（txt/srt/md/json），可选用任意 OpenAI 兼容接口整理成深度笔记。同一套脚本同时是 skill、MCP server、DSH 插件和命令行工具。",
+  "type": "module",
+  "license": "MIT",
+  "author": "liupangyu",
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "cordis", "skill", "mcp", "whisper", "faster-whisper", "yt-dlp", "视频转文字", "逐字稿", "字幕", "笔记"],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0-rc.1 <0.3.0"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib", "scripts", "assets", "references", "examples", "SKILL.md", "cordis.patch.yml", "README.md", "LICENSE"],
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/runner.js",
+    "test": "node --test test/*.test.mjs",
+    "selftest": "python3 scripts/selftest.py"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

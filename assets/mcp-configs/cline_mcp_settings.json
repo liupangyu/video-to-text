@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "video-to-text": {
+      "command": "python3",
+      "args": ["/absolute/path/to/video-to-text/scripts/mcp_server.py"],
+      "env": {
+        "VTT_MODEL_SIZE": "small"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

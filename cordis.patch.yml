@@ -1,0 +1,18 @@
+# video-to-text — bundle patch
+# 关掉插件不用卸载：在 profile 自己的 cordis.patch.yml 里写
+#   - id: video-to-text
+#     disabled: true
+# 插件配置（可选）写在同一条目的 config 下，例如：
+#   - id: video-to-text
+#     config:
+#       pythonPath: ''          # 留空=自动（Windows 用 python，其他用 python3）
+#       outDir: ''              # 留空=用户主目录/vtt-output
+#       model: small
+#       language: zh
+#       timeoutMinutes: 180
+#       env:
+#         VTT_API_BASE: http://127.0.0.1:11434/v1
+#         VTT_LLM_MODEL: qwen2.5:7b
+- insert:
+    - id: video-to-text
+      name: 'video-to-text'
